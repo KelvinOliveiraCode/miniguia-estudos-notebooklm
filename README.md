@@ -6,7 +6,7 @@
 
 ## O que é
 
-Miniguia de engenharia de prompts para estudar com o NotebookLM: uma sequência de dez prompts que leva um conjunto de fontes de uma leitura inicial até um resumo próprio, passando por mapa de conceitos, perguntas de verificação e revisão espaçada. O repositório é de documentação — o artefato é o guia, não um programa.
+Miniguia de engenharia de prompts para estudar com o NotebookLM: uma sequência de dez prompts que leva um conjunto de fontes de uma leitura inicial até um resumo próprio, passando por mapa de conceitos, perguntas de verificação e revisão espaçada. O repositório é de documentação, o artefato é o guia, não um programa.
 
 ## Status
 
@@ -15,10 +15,10 @@ Concluído como artefato de texto. O guia está publicado neste README e pressup
 ## Funcionalidades
 
 - **Sequência de dez prompts** com um objetivo por etapa, sem repetir pedido.
-- **Aterramento nas fontes**: todo prompt exige citação do trecho de origem e resposta "não encontrado" quando o material não cobre o ponto.
-- **Progressão de Bloom**: da identificação de conceitos à aplicação e à autoavaliação.
-- **Revisão espaçada**: prompts que geram cartões e perguntas de recapitulação a partir do próprio material.
-- **Roteiro de estudo**: ordem recomendada e tempo aproximado por etapa.
+- Aterramento nas fontes: todo prompt exige citação do trecho de origem e resposta "não encontrado" quando o material não cobre o ponto.
+- Progressão de Bloom: da identificação de conceitos à aplicação e à autoavaliação.
+- Revisão espaçada: prompts que geram cartões e perguntas de recapitulação a partir do próprio material.
+- Roteiro de estudo: ordem recomendada e tempo aproximado por etapa.
 - **Formato de saída em Markdown**, pronto para colar em um caderno ou no README de outro projeto.
 
 ## Arquitetura
@@ -56,7 +56,7 @@ Os dez prompts:
 
 ## Estrutura do repositório
 
-```
+```text
 miniguia-estudos-notebooklm/
 ├── README.md      # guia + 10 prompts (pt-BR)
 ├── README.en.md   # versão em inglês
@@ -82,11 +82,11 @@ Não há testes automatizados. O controle de qualidade é o próprio prompt: se 
 
 ## Decisões técnicas e trade-offs
 
-- **Sequência única em vez de catálogo solto**: cada prompt depende do anterior e o estudo tem ordem; em troca, quem quer só um resumo precisa ignorar o restante.
-- **Exigir citação sempre**: reduz resposta inventada e treina leitura ativa; em troca, deixa a saída mais verbosa.
-- **Poucas fontes por notebook**: melhora a precisão das citações; em troca, temas amplos exigem vários notebooks.
-- **Cartões em texto, não em app de repetição espaçada**: sem dependência externa; em troca, o agendamento da revisão fica manual.
-- **Guia em README**: versionável e gratuito; em troca, não há notebook compartilhado nem histórico de execução.
+- Sequência única em vez de catálogo solto: cada prompt depende do anterior e o estudo tem ordem; em troca, quem quer só um resumo precisa ignorar o restante.
+- Exigir citação sempre: reduz resposta inventada e treina leitura ativa; em troca, deixa a saída mais verbosa.
+- Poucas fontes por notebook: melhora a precisão das citações; em troca, temas amplos exigem vários notebooks.
+- Cartões em texto, não em app de repetição espaçada: sem dependência externa; em troca, o agendamento da revisão fica manual.
+- Guia em README: versionável e gratuito; em troca, não há notebook compartilhado nem histórico de execução.
 
 ## Limitações conhecidas e roadmap
 

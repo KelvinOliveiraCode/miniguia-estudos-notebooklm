@@ -6,7 +6,7 @@
 
 ## What it is
 
-A prompt-engineering miniguide for studying with NotebookLM: a sequence of ten prompts that takes a set of sources from first reading to a summary of your own, through a concept map, comprehension questions and spaced review. This is a documentation repository — the artefact is the guide, not a program.
+A prompt-engineering miniguide for studying with NotebookLM: a sequence of ten prompts that takes a set of sources from first reading to a summary of your own, through a concept map, comprehension questions and spaced review. This is a documentation repository, the artefact is the guide, not a program.
 
 ## Status
 
@@ -15,10 +15,10 @@ Complete as a text artefact. The guide is published in this README and assumes t
 ## Features
 
 - **Ten-prompt sequence** with one objective per step, no repeated request.
-- **Grounded in the sources**: every prompt requires quoting the source excerpt and answering "not found" when the material does not cover the point.
-- **Bloom progression**: from identifying concepts to applying them and self-assessing.
-- **Spaced review**: prompts that generate flashcards and recap questions from the material itself.
-- **Study plan**: recommended order and approximate time per step.
+- Grounded in the sources: every prompt requires quoting the source excerpt and answering "not found" when the material does not cover the point.
+- Bloom progression: from identifying concepts to applying them and self-assessing.
+- Spaced review: prompts that generate flashcards and recap questions from the material itself.
+- Study plan: recommended order and approximate time per step.
 - **Markdown output**, ready to paste into a notebook or another project's README.
 
 ## Architecture
@@ -56,7 +56,7 @@ The ten prompts:
 
 ## Repository structure
 
-```
+```text
 miniguia-estudos-notebooklm/
 ├── README.md      # Portuguese version
 ├── README.en.md   # guide + 10 prompts (this file)
@@ -82,11 +82,11 @@ There are no automated tests. Quality control is the prompt itself: if an answer
 
 ## Technical decisions and trade-offs
 
-- **A single sequence instead of a loose catalogue**: each prompt depends on the previous one and the study has an order; in exchange, someone who only wants a summary has to ignore the rest.
-- **Always requiring citations**: reduces invented answers and trains active reading; in exchange, the output is more verbose.
-- **Few sources per notebook**: improves citation accuracy; in exchange, broad topics need several notebooks.
-- **Flashcards as text, not in a spaced-repetition app**: no external dependency; in exchange, review scheduling is manual.
-- **Guide as a README**: versionable and free; in exchange, there is no shared notebook or execution history.
+- A single sequence instead of a loose catalogue: each prompt depends on the previous one and the study has an order; in exchange, someone who only wants a summary has to ignore the rest.
+- Always requiring citations: reduces invented answers and trains active reading; in exchange, the output is more verbose.
+- Few sources per notebook: improves citation accuracy; in exchange, broad topics need several notebooks.
+- Flashcards as text, not in a spaced-repetition app: no external dependency; in exchange, review scheduling is manual.
+- Guide as a README: versionable and free; in exchange, there is no shared notebook or execution history.
 
 ## Known limitations and roadmap
 
